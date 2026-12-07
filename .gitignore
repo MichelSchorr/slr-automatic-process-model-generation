@@ -1,0 +1,35 @@
+---
+
+### 4. `.gitignore`
+
+Como o repositório **inclui propositalmente** PDFs de documentação autoral (`protocolo_slr_inicial.pdf`, `documentacao_selecao_1A.pdf`, etc.), o `.gitignore` não deve bloquear todos os `.pdf` globalmente, mas sim proteger contra o envio acidental de arquivos temporários do Excel/OS e de pastas locais contendo PDFs protegidos por direitos autorais[cite: 2589, 2592]:
+
+```gitignore
+# Arquivos temporários e de bloqueio do Microsoft Office / LibreOffice
+~$*.xlsx
+~$*.xls
+~$*.docx
+.~lock.*
+
+# Arquivos de sistema operacional
+.DS_Store
+.DS_Store?
+._*
+Thumbs.db
+desktop.ini
+
+# Pastas privadas locais (PDFs de estudos primários, rascunhos descartados e logs pessoais)
+99_privado*/
+artigos_primarios/
+pdfs_estudos/
+rascunhos_internos/
+
+# Caso algum PDF de estudo primário (padrão E00001.pdf ... E00123.pdf) seja salvo localmente na raiz ou subpastas
+E00*.pdf
+
+# Cache de scripts locais (caso utilize Python/Jupyter para inspeção)
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.venv/
+venv/

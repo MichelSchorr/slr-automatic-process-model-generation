@@ -1,0 +1,33 @@
+cff-version: 1.2.0
+message: "If you use this dataset, taxonomy manual, or analytical report in your research, please cite it using the metadata below."
+title: "Automatic Business Process Model Generation: A Systematic Literature Review (2020–2026) — Replication Package"
+type: dataset
+version: "v1.0-tcc"
+date-released: "2026-12-06"
+license: "CC-BY-4.0"
+repository-code: "https://github.com/<seu-usuario>/slr-automatic-process-model-generation"
+authors:
+  - family-names: "Schorr"
+    given-names: "Michel Monteiro"
+    affiliation: "Instituto de Computação, Universidade Federal do Rio de Janeiro (IC-UFRJ)"
+abstract: >-
+  Open replication and audit package for the Systematic Literature Review (SLR) on automatic and semi-automatic business process model generation (2020–2026). Includes raw bibliographic exports, PRISMA screening spreadsheets (853 deduplicated records, N = 57 included primary studies, M = 198 extracted approaches), the complete extraction taxonomy guide, deterministic analysis workbooks, and detailed analytical reports across seven research questions (RQ0–RQ6).
+keywords:
+  - "Business Process Management"
+  - "Process Modeling"
+  - "Automatic Process Model Generation"
+  - "Process Mining"
+  - "Large Language Models"
+  - "Systematic Literature Review"
+preferred-citation:
+  type: thesis
+  title: "Geração Automática de Modelos de Processos de Negócio: Uma Revisão Sistemática da Literatura (2020–2026)"
+  authors:
+    - family-names: "Schorr"
+      given-names: "Michel Monteiro"
+  year: 2026
+  thesis-type: "Trabalho de Conclusão de Curso (Bacharelado em Ciência da Computação)"
+  institution:
+    name: "Universidade Federal do Rio de Janeiro (UFRJ), Instituto de Computação"
+    city: "Rio de Janeiro"
+    country: "BR"
